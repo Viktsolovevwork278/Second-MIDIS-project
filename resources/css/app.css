@@ -1,0 +1,178 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.create-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 50px auto 50px auto;
+    width: 500px;
+}
+
+.create-form input {
+    padding: 10px;
+    border: 1px solid #000;
+    border-radius: 10px;
+    color: #000;
+    font-size: 14px;
+}
+
+.create-form textarea {
+    padding: 10px;
+    border: 1px solid #000;
+    border-radius: 10px;
+      color: #000;
+    font-size: 14px;
+}
+
+.create-title, .reports-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #000;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.create-form button {
+    padding: 10px;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 14px;
+    background-color: #000000;
+    cursor: pointer;
+} 
+
+.reports-control {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.reports-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+.report {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+}
+.reports-number {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.reports-description {
+    font-size: 14px;
+    font-weight: 400;
+}
+.reports-created-at {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.reports-delete-button {
+    padding: 10px;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 14px;
+    background-color: #000000;
+    cursor: pointer;
+}
+
+.reports-create-button {
+    position: fixed;
+    top: 10%;
+    right: 0;
+    transform: translate(-50%, -50%);
+    padding: 2px 10px ;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 14px;
+    background-color: #000000;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.reports-status {
+    font-size: 14px;
+    font-weight: 600;
+    padding: 5px;
+    border-radius: 10px;
+    color: #ffffff;
+    max-width: 130px;
+}
+
+.reports-status-new {
+    font-size: 14px;
+    font-weight: 600;
+    padding: 5px;
+    border-radius: 10px;
+    color: #ffffff;
+    background-color: #2210ab;
+    max-width: 130px;
+}
+.reports-status-agree {
+    font-size: 14px;
+    font-weight: 600;
+    padding: 5px;
+    border-radius: 10px;
+    color: #ffffff;
+    background-color: #16854f;
+    max-width: 130px;
+}
+.reports-status-not-agree {
+    font-size: 14px;
+    font-weight: 600;
+    padding: 5px;
+    border-radius: 10px;
+    color: #ffffff;
+    background-color: #830606;
+    max-width: 130px;
+}
+
+.reports-pagination {
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+.reports-filter {
+    margin-bottom: 20px;
+}
+.reports-filter p{
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.reports-filter a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #000000;
+}
+
+.reports-filter ul {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
